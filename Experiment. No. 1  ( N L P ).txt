@@ -1,0 +1,129 @@
+Experiment. No. 1  ( N L P )
+
+1
+
+Aim: The aim of this practical is to perform tout preprocessing, including
+
+Tokenization
+
+2. Filtration
+
+3. Script Validation
+
+4. Stop Word Removal
+
+5. Stemming
+
+---------------------------------------------------------------------------------------------------
+
+Objective:
+
+To implement & analyze the basics of preprocessing toxt...
+
+Theory:
+
+In Natural Language Processing (MP), of text is a crucial teste preprocessing and fortis as torucialta for further analysis. to
+
+It involves several key techniques:-
+
+Text Preprocessing Technique's
+
+↓
+
+↓
+
+Tokenization
+
+Filtration
+
+Script Validation
+
+Stop Word Removal
+
+Stemming
+-------------------------------------------------------------------------------------------------------------------------------
+
+1.
+
+Tokenization:
+
+Tokenization is the process of brealking a tent into individual wards or tokens. These tokens are the basic units of meaning in a text.
+
+"quick" For eg. The sentence The quick brown fox" would be tokenized into & The" "brown", "fox"].
+
+
+
+2. Filtration
+
+Filtration involves removing unwanted or irrelevant characters. or symbols from the tent. This may include special characters, or any non-alphabetic punctuation marks, characters."
+
+
+
+3.
+
+Script Validation
+
+Script Validation involves ensuring that the tent is in the expected. script or writing sera system. For Instance, you if you're working with English tent, you'd want to check that the is indeed in the Roman Script. text
+
+
+
+4. Stop Word Removal mitosingdal
+
+Stop words are common words (eg., "the", is", and "in") that don't carky significaret meaning on their own. Removing them
+
+can help reduce the dimensionality of the data & focus on more important tams.
+
+
+
+5.
+
+Stemming :-
+
+estemming is the process of reducing a Stemming its base or root form. This "running" & "ran" is achieved by removing suffixes or prefixes. For example, "run would both be stemmed to "run" Stemming helps in reducing the variation of words to a common base form. This can be particularly useful for tent classification
+
+
+
+----------------------------------------------------------------------------------------
+
+
+Cexample:-
+
+Consider the sentence: "The quick brown fore jumps over the lazy dog."
+
+After applying the pre-processing, steps :-
+
+Tokenization: ["The", over, "the", " e", "quick","brown", "fon", "jumps" "Lazy", "Log
+
+"quick", "brown","for", Filtration:["The", "quick" Hortention the The Lazywick, dog bown"; for","jumps",
+
+Script Validation: English: script (Roman alphabet)
+
+Stop Wood Removal: Iquick", "brown", "fox", "jumps", "lazy", "dog"I
+
+Stemning: ["quick", "brown", "dog""] "n", "for", "jump", "lazy",
+
+
+------------------------------------------------------------------------------------------------
+
+
+Algorithm:
+
+Step 1: Importing Libraries
+
+3: && Cleaning Step2: Data lodding & Cl : Remove Punctuation
+
+Stop Remove Remove za stop words
+
+Step 5:
+
+Step 6: Stemming
+
+Step 7: Lemmatization
+
+Step & Vocabulary Building & Validaction 9: Definition & Validation
+
+Steplo: Execution
+
+we Conclusion:- Hence in this experiment successfully performed tokenization, filtration, Script & stemming.
+
+

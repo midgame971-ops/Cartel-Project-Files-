@@ -1,0 +1,145 @@
+Experiment No. 5
+
+Aim:
+
+The aim of the Named Entity Recognition practical is to develop and implement a model that accurately identifies and classifies named entities in text, such as names of people, organizations, and locations.
+
+------------------------------------------------------------------------------------
+
+Lab Objective:
+
+To create a practical based on the NLP concept.
+
+Theory:
+
+Named Entity Recognition (NER) is a crucial task in Natural Language Processing (NLP) that involves identifying entities in a text with predefined categories.
+Named Entities include names of people, locations, organizations, dates, and more.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
+
+1. Tokenization:
+
+This is the first step of NER where text input is divided into individual words or sub-words.
+Example: The cat sat on mat
+is tokenized into:
+['The', 'cat', 'sat', 'on', 'mat']
+
+2. POS Tagging:
+
+POS tagging assigns a grammatical label to each token.
+
+3. NER Labeling:
+
+This is where the actual NER task happens — each token is labeled with its corresponding entity category.
+Common categories include:
+
+Person
+
+Location
+
+Organization
+
+Date / Time
+
+Money
+
+Percent
+
+Miscellaneous entities (MISC)
+
+Example:
+“cat” would be Noun (surrounding words as POS tag)
+
+4. NER Techniques:
+
+a) Rule-Based Systems:
+
+These rely on predefined rules and patterns to identify entities.
+
+b) Machine Learning Models:
+
+Techniques like
+
+Conditional Random Fields (CRF)
+
+Support Vector Machines (SVM)
+
+Deep Learning models like BiLSTM and LSTMs
+
+Transformers
+
+These can be used for NER.
+
+c) Pretrained Models:
+
+Models like BERT, GPT, etc., which are pretrained on massive corpora, can be fine-tuned for NER tasks.
+
+5. Evaluation:
+
+NER models are evaluated using metrics like Precision, Recall, and F1-score, which measure the accuracy of entity recognition.
+
+6. Applications:
+
+Information retrieval
+
+Question answering systems
+
+Machine translation
+
+Sentiment analysis
+
+Named Entity Linking
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+Algorithm:
+
+Step 1:
+
+Import spaCy library.
+
+Step 2:
+
+Load the English language model.
+
+Step 3:
+
+Define a text string that you want to process.
+
+Step 4:
+
+Initialize the spaCy model with the provided text using nlp.
+This creates a Doc object that contains linguistic annotations.
+
+Step 5:
+
+Iterate through the entities identified in the document using a list comprehension, extracting both the entity text and its label.
+
+Step 6:
+
+Print the identified named entities.
+
+---------------------------------------------------------------------------------------------------
+
+Flowchart –
+
+Input: raw text
+
+Sentence segmentation → (list of strings)
+
+Tokenization → tokenized sentence
+
+POS tagging → POS-tagged sentences
+
+Entity detection
+
+Relation detection → (list of tuples)
+
+Flowchart of NER Program
+
+(Your notebook diagram expresses the same steps in a flowchart format)  
+
+-------------------------------------------------------------------------------------------------------------------
+
+Conclusion
+
+Hence in this experiment we successfully implemented Named Entity Recognition models that accurately identify & classify named entities. This significantly contributes to developing intelligent & context-aware systems.

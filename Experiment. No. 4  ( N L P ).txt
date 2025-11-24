@@ -1,0 +1,139 @@
+Experiment No. 4
+
+
+Aim:
+
+The aim of this practical is to implement and understand POS tagging and chunking techniques for natural language processing tasks.
+
+-------------------------------------------------------------------
+
+Objective:
+
+Apply knowledge of parts of speech, understand the concept of chunking, and get familiar with the basic chunk tags.
+
+Theory:
+POS Tagging:
+
+POS tagging is the process of automatically assigning a grammatical category (part of speech) to each word in a sentence.
+In the sentence “He runs quickly”, POS tagging would label “He” as a pronoun, “runs” as a verb, and “quickly” as an adverb.
+
+--------------------------------------------------------------------------------------------------
+
+Importance of POS Tagging:
+
+1.Syntactic Analysis:
+POS tagging helps in understanding the grammatical structure of a sentence.
+
+2.Disambiguation:
+It helps resolve ambiguities that arise from homonyms and polysemy.
+
+3. Information Extraction:
+
+POS tags can be used to identify entities, relationships, and information.
+
+Common POS Tags:
+
+Noun (NN)
+
+Verb (VB)
+
+Adjective (JJ)
+
+Adverb (RB)
+
+Pronoun (PRP)
+
+Preposition (IN)
+
+Conjunction (CC)
+
+Determiner (DT)
+
+Interjection (UH)
+
+Chunking:
+
+Chunking is the process of grouping words together based on their POS tags.
+These groups of words are called “chunks.”
+Chunking is used to identify phrases and extract meaning information from text.
+
+Common Chunk Types:
+
+Noun Phrase (NP)
+
+Verb Phrase (VP)
+
+Prepositional Phrase (PP)
+
+Adjective Phrase (ADJP)
+
+Adverb Phrase (ADVP)
+
+Clausal Phrase (CP)
+
+Parsing:
+
+Chunking forms the basis for more complex syntactic analysis, including parsing, which aims to understand the grammatical structure of sentences.
+
+Challenges:
+
+Ambiguity
+
+Variability
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
+
+Algorithm :
+
+Step 1: Import necessary modules from the NLTK library.
+
+Step 2: Download the required data for Named Entity Chunking using the nltk.download() function.
+
+Step 3: Define a text string that you want to process.
+
+Step 4: Tokenize the input text using the word_tokenize function from NLTK. This converts the text into a list of words (tokens).
+
+Step 5: Perform Part-of-Speech tagging on the tokens using pos_tag(). This assigns a grammatical category (noun, verb, etc.) to each word.
+
+Step 6: Apply Named Entity Chunking using ne_chunk(). This identifies & groups words into named entities like organizations, locations, and persons.
+
+Step 7: Print the POS-tagged text and the chunked text with named entities.
+
+-----------------------------------------------------------------------------------------
+
+Flowchart of POS Tag Chunking Program
+Flowchart:
+
+1 → Tokenization
+2 → Sentence Splitting
+3 → POS Tagger
+4 → Named Entity Recognizer
+5 → Noun Phrase (NP) Chunker
+6 → Verb Phrase (VP) Chunker
+
+(Arrows indicate the flow from one step to the next.)
+
+There is also a box labeled "NLP requirements" and another labeled "Glossary Terms", pointing toward the flowchart steps.
+
+On the right side, the labels appear in boxes:
+
+Tokenization
+
+Sentence splitter
+
+POS Tagger
+
+Named Entity Recognizer
+
+Noun Phrase (NP) chunker
+
+Verb Phrase (VP) chunker
+
+
+------------------------------------------------------------------------------------------------------------------------------
+
+Conclusion:
+
+In this experiment, we implemented & understood how POS tagging and chunking techniques are useful for Natural Language Processing tasks.
+These techniques play a pivotal role by accurately identifying & categorizing the grammatical components of text, enabling machines to understand human language more effectively.

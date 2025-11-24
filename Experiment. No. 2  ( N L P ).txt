@@ -1,0 +1,120 @@
+Experiment No. 2
+
+Aim:
+The aim of the practical is to conduct morphological analysis to understand & analyze the structure of linguistic forms.
+
+
+------------------------------------------------------------------------
+
+Theory:
+Morphology analysis is a linguistic study that deals with the internal structure of words in a language.
+
+Morpheme:
+It is the smallest unit of meaning in a language. It can be a word itself or a part of a word (prefixes, suffixes, etc.).
+Example:
+Word “Unhappiness” has 3 morphemes —
+“un”, “happy”, “ness”
+
+Morphemes
+→ Free
+→ Bound
+  ↳ Derivational
+  ↳ Inflectional
+
+Free & Bound Morphemes:
+Free morphemes can stand alone as words by themselves & carry meaning.
+Example: dog, run, book — all are free morphemes.
+
+Bound Morphemes:
+Bound morphemes can’t stand alone.
+They must be attached to other morphemes to convey meaning – usually prefixes & suffixes.
+
+Inflectional vs Derivational Morphemes:
+
+Inflectional morphemes alter the form of a word to indicate grammatical information like tense, case, number, etc.
+For example:
+
+example-s' in cats indicates plural.
+
+Derivational morphemes are used to create new words or change the grammatical category of a word.
+For example:
+
+Adding -ness to happy creates happiness, changing happy (adjective) to a noun.
+
+-------------------------------------------------------------------------------------------------------------
+
+Morphological Process:
+
+Affixation:
+This involves adding prefixes or suffixes to a base.
+
+Compounding:
+It involves combining two or more free morphemes to create a new word.
+
+Reduplication:
+This process involves repeating a morpheme.
+
+Blending:
+This involves combining parts of two words to create a new one, often through truncation or fusion.
+
+Conversion (Zero Derivation):
+This is a process where a word changes its grammatical category.
+
+Allomorphy:
+This refers to the variation in pronunciation of a morpheme depending on its context.
+
+Examples:
+
+Word: Unhappiness
+Morphemes:
+
+“un” (bound)
+
+“happy” (free)
+
+“ness” (bound)
+
+Affixes:
+
+Prefix: “un”
+
+Suffix: “ness”
+
+Inflectional:
+
+None
+
+Derivational:
+
+“un” & “ness”, as they create a new word & change grammatical category.
+
+
+------------------------------------------------------------------------------------------------------------------------
+
+Algorithm:
+
+Step 1: Import necessary libraries
+Step 2: Load the SpaCy model
+Step 3: Get user input
+Step 4: Process the sentences with SpaCy
+Step 5: Extract POS information
+Step 6: Create table headers
+Step 7: Define tables
+Step 8: Print the tables
+Step 9: End of code
+
+Flowchart:
+
+Input Wordform
+→ Possessive Case Analysis
+→ Pre-inflectional Analysis
+→ Inflectional Analysis
+→ Derivational Analysis
+→ Analysis Result
+→ End
+
+------------------------------------------------------------------------------------------
+
+Conclusion:
+
+Hence in this experiment, we successfully performed morphological analysis to understand and analyze the structure of linguistic forms.

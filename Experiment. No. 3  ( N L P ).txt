@@ -1,0 +1,90 @@
+Experiment No. 3
+
+Aim:
+The aim of this practical is to implement & analyze an N-gram Model for language modeling.
+
+---------------------------------------------------------------------
+
+Theory:
+
+N-grams are an essential concept in Natural Language Processing used to analyze and model sequences of words or characters in text.
+An N-gram is a contiguous sequence of N items (which can be words, characters, etc.) from a given sample of text or speech.
+These items can be letters, syllables, words, or even larger sequences depending on the application.
+
+Types of N-grams:
+
+Unigrams (1-grams)
+
+Bigrams (2-grams)
+
+Trigrams (3-grams)
+
+4-grams, 5-grams, etc.
+--------------------------------------------------------------------------------------------
+
+Uses of N-grams:
+
+1.Language Modeling:
+N-grams are used in predicting the next word in a sequence of text, making them essential for various applications.
+
+2. Text Classification:
+N-grams are used to represent documents as text for classification tasks and also used in various machine learning algorithms for same.
+
+3. Information Retrieval:
+In search engines, N-grams can be used to index documents & query terms. This helps in ranking & retrieving relevant documents.
+
+4. Speech Recognition:
+N-grams can be used to model sequences of phonemes or words in speech recognition systems, aiding in accurate transcription of spoken language.
+
+--------------------------------------------------------------------------------------------------------------
+
+* Limitations:
+
+1. Sparsity:
+For larger values of N, data sparsity problem arises. Many N-grams occur very infrequently, making them less reliable for modeling.
+
+2. Loss of Context:
+N-grams have limited contextual information, especially for larger values of N. They can’t capture long-range dependencies in text.
+
+3. Backoff & Interpolation:
+For better language modeling, you can combine N-grams of different lengths using techniques like back-off & interpolation to capture various levels of context.
+
+* N-gram Probability:
+The probability of an N-gram occurring in a text can be estimated by:
+
+𝑃(𝑊𝑛∣𝑊𝑛−1,𝑊𝑛−2,…,𝑊1)=Count(𝑊𝑛−1,𝑊𝑛−2,…,𝑊1,𝑊𝑛)/
+                        Count(𝑊𝑛−1,𝑊𝑛−2,…,𝑊1)
+
+----------------------------------------------------------------------------------------------------
+
+Algorithm:
+
+Step 1: Import necessary libraries
+Step 2: Define the function generate_ngrams
+Step 3: Define the function calculate_probability_matrix
+Step 4: Define the function print_ngram_probability
+Step 5: User Input
+Step 6: Generate N-grams & calculate probability
+Step 7: Print N-gram probabilities
+Step 8: End of code
+
+Flowchart
+Data 
+   ↓
+Data Preparation
+   ↓
+Text Pre-Processing
+   ↓
+N-gram TF Feature Extraction
+   ↓
+------------------------------------------
+| Deploy Web Service with N-grams TF model |   | Train & Evaluate Models |   | Unigram TF-IDF Feature Extraction |
+------------------------------------------
+                             ↓
+         Deploy Web Service with Unigram TF-IDF model
+
+------------------------------------------------------------------------------------------
+
+Conclusion:
+
+Hence, in this experiment, we successfully implemented & analyzed an N-gram model for language modeling.
